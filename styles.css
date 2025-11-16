@@ -1,0 +1,155 @@
+/* PALETA VERDE OSCURA */
+:root {
+    --verde-oscuro: #0b2e24;
+    --verde: #145a44;
+    --verde-claro: #7cd6a0;
+    --fondo: #071612;
+    --texto: #d5f5e3;
+}
+
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    overflow-x: hidden;
+}
+
+/* ANIMACIONES SCROLL */
+.fade-scroll {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.9s ease-out;
+}
+
+.fade-scroll.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HERO */
+.hero {
+    background: url("17.jpeg") center/cover no-repeat;
+    padding: 150px 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero-content {
+    background: rgba(10, 30, 25, 0.1);
+    padding: 30px 50px;
+    border-radius: 15px;
+    display: inline-block;
+    backdrop-filter: blur(3px);
+}
+
+/* GALERÍA */
+.galeria {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.imagenes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.imagenes-grid img {
+    width: 100%;
+    border-radius: 15px;
+    border: 4px solid var(--verde);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    transition: transform 0.3s;
+}
+
+.imagenes-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* MAPA */
+.map-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#map {
+    width: 100%;
+    height: 450px;
+    border-radius: 15px;
+    border: 4px solid var(--verde-claro);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* TARJETAS */
+.cards {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: #0f2d25;
+    color: var(--texto);
+    padding: 25px;
+    border-radius: 18px;
+    border-left: 10px solid var(--verde-claro);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #0b2620;
+    margin-top: 40px;
+    color: var(--verde-claro);
+}
+
+/* CORAZONES FLOTANDO */
+#floating-hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    color: #ff6b81;
+    font-size: 18px;
+    animation: float 6s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-120vh) scale(1.8);
+        opacity: 0;
+    }
+}
